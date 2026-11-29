@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link data-mgx-overview="icon" rel="icon" href="https://public-frontend-1300249583.cos.ap-nanjing.myqcloud.com/commonfile/DefaultAppLogo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-mgx-overview="title">动漫梦境网页</title>
+    <meta data-mgx-overview="description" name="description" content="沉浸式3D互动网站，融合现实与精美动画，带你步入生动的魔幻世界。" />
+    <meta name="author" content="Atoms" />
+
+    <meta data-mgx-overview="og:title" property="og:title" content="动漫梦境网页" />
+    <meta data-mgx-overview="og:description" property="og:description" content="沉浸式3D互动网站，融合现实与精美动画，带你步入生动的魔幻世界。" />
+    <meta property="og:type" content="website" />
+    <script type="module" crossorigin src="/assets/index-C1-WixKu.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/ui-vendor-DkcdCbvZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/utils-vendor-8qid3I41.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-vendor-By7-7sRn.js">
+    <link rel="modulepreload" crossorigin href="/assets/router-vendor-D7ETdU59.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DSn3Ep_C.css">
+    <meta data-mgx-overview="og:image" property="og:image" content="https://public-frontend-1300249583.cos.ap-nanjing.myqcloud.com/commonfile/DefaultAppLogo.png" />
+  <meta data-mgx-overview="twitter:title" name="twitter:title" content="动漫梦境网页" />
+  <meta data-mgx-overview="twitter:description" name="twitter:description" content="沉浸式3D互动网站，融合现实与精美动画，带你步入生动的魔幻世界。" />
+  <meta data-mgx-overview="twitter:image" name="twitter:image" content="https://public-frontend-1300249583.cos.ap-nanjing.myqcloud.com/commonfile/DefaultAppLogo.png" />
+</head>
+
+  <body>
+    <div id="root"></div>
+  <script src="https://public-frontend-cos.metadl.com/commonfile/appPlugins-prod-1795616324228.js"
+                     crossorigin="anonymous"
+                     referrerpolicy="no-referrer"></script></body>
+</html>
