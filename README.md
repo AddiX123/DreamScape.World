@@ -1,6 +1,8 @@
 # DREAMSCAPE (夢界)
 ### Where Reality Dissolves Into Animated Wonder
 
+<p align="center"><img src="assets/origin-city.svg" alt="Dreamscape futuristic city at sunset" width="100%" /></p>
+
 > An immersive, anime-inspired digital storytelling experience built around cinematic environments, atmospheric visuals, motion and exploration.
 
 **Repository:** [AddiX123/DreamScape.World](https://github.com/AddiX123/DreamScape.World)  
@@ -63,6 +65,8 @@ The journey moves through a futuristic city at sunset, an enchanted forest, an i
 
 ### 01 — Origin: The Beginning
 
+<p align="center"><img src="assets/origin-city.svg" alt="Origin — futuristic city at sunset" width="100%" /></p>
+
 **Purpose:** Introduce the Dreamscape identity and welcome visitors into the experience.
 
 **Visible content**
@@ -87,6 +91,8 @@ The journey moves through a futuristic city at sunset, an enchanted forest, an i
 **Experience role:** Establishes the identity, mood and visual language of the website before visitors enter the other environments.
 
 ### 02 — Forest: Enchanted Forest
+
+<p align="center"><img src="assets/enchanted-forest.svg" alt="Enchanted forest environment" width="100%" /></p>
 
 **Japanese heading:** 森林  
 **Section title:** **ENCHANTED FOREST**
@@ -113,6 +119,8 @@ The journey moves through a futuristic city at sunset, an enchanted forest, an i
 **Experience role:** Introduces the themes of exploration, creativity, discovery and emotion through a forest setting.
 
 ### 03 — Ocean: Infinite Ocean
+
+<p align="center"><img src="assets/infinite-ocean.svg" alt="Infinite ocean and sunset pier" width="100%" /></p>
 
 **Japanese heading:** 海洋  
 **Section title:** **INFINITE OCEAN**
@@ -149,6 +157,8 @@ These are the figures displayed as part of the visual presentation. They should 
 
 ### 04 — Stars: Celestial Canvas
 
+<p align="center"><img src="assets/celestial-canvas.svg" alt="Celestial canvas with aurora and stars" width="100%" /></p>
+
 **Japanese heading:** 星空  
 **Section title:** **CELESTIAL CANVAS**
 
@@ -174,6 +184,8 @@ These are the figures displayed as part of the visual presentation. They should 
 **Experience role:** Brings together the themes of dreams, memories and guidance in a celestial setting.
 
 ### 05 — Story: The Story
+
+<p align="center"><img src="assets/story-galaxy.svg" alt="Story section starry galaxy" width="100%" /></p>
 
 **Japanese heading:** 物語  
 **Section title:** **THE STORY**
@@ -220,6 +232,8 @@ This section shifts the experience from exploring environments to following a co
 The recording demonstrates horizontal movement of the chapter presentation. It does not verify whether each card opens a separate page, modal or expanded reading view.
 
 ### Finale — The Journey Never Ends
+
+<p align="center"><img src="assets/journey-finale.svg" alt="The journey never ends — glowing galaxy" width="100%" /></p>
 
 **Main heading:** **The Journey Never Ends**
 
@@ -272,6 +286,8 @@ The navigation is intended to help visitors move between the major environments 
 ---
 
 ## Background Music Interface
+
+<p align="center"><img src="assets/music-widget.svg" alt="Lo-fi Anime Vibes music player interface" width="100%" /></p>
 
 A floating music widget is visible near the bottom-right of the experience.
 
